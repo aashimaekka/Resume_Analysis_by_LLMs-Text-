@@ -2,8 +2,8 @@
 
 📋 Overview
 
-This project leverages LangChain and LangGraph to build an intelligent pipeline for parsing, analyzing, and extracting insights from resumes.
-It automates resume interpretation by applying LLM-powered text extraction, structured information retrieval, and semantic analysis to identify key skills, experience, and suitability for roles.
+This code leverages LangChain and LangGraph to build an intelligent pipeline for parsing, analyzing, and extracting insights from resumes.
+It automates resume interpretation by applying LLM-powered text extraction and understanding, structured information retrieval, and semantic analysis to identify key skills, experience, and suitability for target roles.
 
 
 🚀 Features
@@ -17,6 +17,6 @@ It automates resume interpretation by applying LLM-powered text extraction, stru
 Python 3.10+
 LangChain — for LLM chaining and prompt orchestration
 LangGraph — for defining graph-based agent workflows
-OpenAI API — for  text analysis
+OpenAI API — LLM model for  text analysis
 Jupyter Notebook — for experimentation and visualization
 
